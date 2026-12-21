@@ -13,3 +13,8 @@ This project is a Banking System with an AI Chatbot.
 - Practice software development.
 - Learn Git version control.
 - Build banking application features.
+## Login Feature
+
+- Login functionality is under development.
+- User authentication will be implemented.
+- Input validation will be added.
